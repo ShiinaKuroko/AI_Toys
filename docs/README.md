@@ -9,6 +9,7 @@
 | --- | --- |
 | 刚拿到仓库 / 换新电脑 | [项目 README](../README.md) → [环境配置](environment.md) → [技术架构](architecture.md) → [开发范式](development.md) |
 | 想清楚做什么产品 | [产品说明](product.md) → [路线图](roadmap.md) → [设计原则](design.md) → [安全隐私](security-privacy.md) |
+| 规划《潮汐物语》（工作名）玩法 | [玩法设计蓝图（草案）](game-tidal-tales.md) |
 | 写代码 / 加模块 / 重构 | [开发范式](development.md) → [技术架构](architecture.md) → [Toy SDK 约束](../.agents/skills/toy-sdk/SKILL.md) → [测试](testing.md) |
 | 使用或补充素材资产 | [资产体系](assets.md) → [资产区规则](../assets/README.md) → [AI 娘图鉴](../assets/ai-girl-catalog/README.md) |
 | 发布 / 线上出问题 | [项目 README](../README.md)（部署入口） → [测试](testing.md) → [发布与回滚](release.md) → [运维](operations.md) |
@@ -23,6 +24,7 @@
 | [product.md](product.md) | 产品定位、用户、价值、边界、非目标、开放问题 | 产品方向或范围变化时 |
 | [roadmap.md](roadmap.md) | 阶段、里程碑、候选方向、开放问题 | 里程碑状态或优先级变化时 |
 | [design.md](design.md) | 设计原则、视觉基线、交互模式、文案、无障碍 | 交互/视觉规范或组件模式变化时 |
+| [game-tidal-tales.md](game-tidal-tales.md) | 《潮汐物语》（工作名，候选名见文档 §0.2）AI 娘放置经营 + 2.5D 网格小镇玩法设计蓝图（数值、建筑、科技、道路、组合、素材任务书） | 玩法设定确认或变更时 |
 | [architecture.md](architecture.md) | 技术栈、数据流、目录边界、SDK 适配、构建、扩展点 | 模块边界、依赖、构建或数据流变化时 |
 | [development.md](development.md) | 开发范式、命名、新增模块、重构优化、依赖治理、自检 | 工程约定或脚手架流程变化时 |
 | [environment.md](environment.md) | 工具链版本、新电脑配置、登录、常见问题、升级规则 | 版本基线或环境步骤变化时 |
