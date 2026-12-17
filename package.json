@@ -1,0 +1,22 @@
+{
+  "name": "ai-toys",
+  "private": true,
+  "version": "0.1.0",
+  "description": "AI Toys - B站 Toy 前端项目（Vite + TypeScript + Toy JS SDK）",
+  "type": "module",
+  "packageManager": "pnpm@11.28.5",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "check:docs": "node scripts/check-docs.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4"
+  }
+}

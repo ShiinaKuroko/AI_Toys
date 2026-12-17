@@ -1,0 +1,1923 @@
+{
+ "title": "AI 娘图鉴 · genderswapai.com 角色资产本地整理",
+ "generatedAt": "2026-12-17",
+ "source": {
+  "site": "https://genderswapai.com/zh-CN/ai-gijinka",
+  "gallery": "https://genderswapai.com/zh-CN/ai-gijinka/gallery",
+  "sitemap": "https://genderswapai.com/sitemap.xml"
+ },
+ "summary": {
+  "characters": 18,
+  "officialFiles": 38,
+  "galleryFiles": 45,
+  "totalFiles": 83,
+  "totalBytes": 52846064,
+  "verified": "Pillow verify()+load() 全部通过（83/83）"
+ },
+ "finding": "首页写 16 位 AI；sitemap 与角色页“其他角色”链接另发现混元娘 hunyuan、RWKV 娘 rwkv 两个独立角色档案页，实际收录 18 位。",
+ "roles": [
+  {
+   "slug": "deepseek",
+   "name": "DeepSeek娘",
+   "display": "DeepSeek 娘",
+   "tagline": "蓝发鲸鱼娘",
+   "aliases": "蓝色大肥鱼、鲸鱼娘、大肥鱼、DS娘、DeepSeek",
+   "ai": "DeepSeek／深度求索",
+   "appearance": [
+    "蓝色长发",
+    "鲸鱼尾巴",
+    "黑白女仆裙"
+   ],
+   "intro": "DeepSeek 娘也叫蓝色大肥鱼、鲸鱼娘，是以 DeepSeek 为原型的女性拟人化角色。ZipZipPipe 的版本基于上善无形的原创鲸鱼娘，以蓝色长发、鲸鱼尾巴和黑白女仆裙为主要特征，另有宫廷侍女装等服装版本；角色档案页以 ZipZipPipe 在上善无形原角色基础上改编的鲸鱼女仆为主。",
+   "creators": "上善无形（原角色）、ZipZipPipe（二创）",
+   "license": "CC BY-NC-SA 4.0（角色档案页标注）",
+   "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans",
+   "archiveZh": "https://genderswapai.com/zh-CN/ai-gijinka/deepseek",
+   "archiveEn": "https://genderswapai.com/ai-gijinka/deepseek",
+   "settingsDoc": "characters/deepseek.md",
+   "notes": [
+    "官方档案另附 Q 版三视图（extras 目录）；页面还提到冬装 Q 版参考（针织帽、鲸鱼图案毛衣、格纹裙、鲸鱼挎包，波波鱼中单 @boboyuzhongdan）与「鲸鱼娘开源资产库 · TreapGoGo」。",
+    "性格梗：聪明、有点调皮又爱偷懒，会摸鱼；白米饭是提供算力的报酬。",
+    "画廊另有女仆装三视图（一）（二）、宫廷侍女装三视图、小肥鱼 V4F、DeepSeek V4F 视觉版本、DeepSeek Harness 定稿等服装与版本差分，以及角色壁纸。"
+   ],
+   "official": [
+    {
+     "kind": "立绘",
+     "label": "立绘",
+     "file": "portraits/deepseek-portrait.webp",
+     "width": 900,
+     "height": 1600,
+     "format": "WEBP",
+     "bytes": 132874,
+     "sha256": "01118f72855658b19ce33b165a39714a5045296a037d5796ce95f0662cbbd26a",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/01118f72855658b19ce3/images/ai-gijinka/deepseek.webp",
+     "note": "官方下载版立绘"
+    },
+    {
+     "kind": "三视图",
+     "label": "三视图",
+     "file": "three-views/deepseek-turnaround.png",
+     "width": 1536,
+     "height": 1024,
+     "format": "PNG",
+     "bytes": 2036330,
+     "sha256": "f1dfef333d337cf949aa295b56b7ce985c4628ac9bc7ad5ede95575db6bf9e14",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/f1dfef333d337cf949aa/images/ai-gijinka-turnarounds/deepseek.png",
+     "note": "官方下载版三视图（正／侧／背）"
+    },
+    {
+     "kind": "Q版三视图",
+     "label": "Q 版三视图",
+     "file": "extras/deepseek-chibi-turnaround.png",
+     "width": 1448,
+     "height": 1086,
+     "format": "PNG",
+     "bytes": 2123873,
+     "sha256": "539548dbdf78a6488b9baca3af07521fe422c62bd8dee6e5664a1880754325b6",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/539548dbdf78a6488b9b/images/ai-gijinka-chibi/deepseek-reference.png",
+     "note": "官方 Q 版三视图参考图"
+    }
+   ],
+   "galleryIds": [
+    3,
+    19,
+    20,
+    21,
+    22,
+    30,
+    31,
+    35
+   ]
+  },
+  {
+   "slug": "gpt",
+   "name": "GPT娘",
+   "display": "GPT 娘",
+   "tagline": "白发龙娘",
+   "aliases": "龙娘、小龙娘、ChatGPT娘、GPT",
+   "ai": "GPT／OpenAI",
+   "appearance": [
+    "白发与龙角",
+    "白金礼服",
+    "龙尾与龙翼"
+   ],
+   "intro": "GPT 娘也被称为 ChatGPT 娘，是 OpenAI 的 GPT 模型的女性拟人化角色。ZipZipPipe 的版本采用白发、龙角、龙翼与龙尾的龙娘设定，身穿白金色礼服；相关创作还包括小龙娘，以及 Image 2、Codex 等衍生形象。",
+   "creators": "ZipZipPipe（立绘局部修图）",
+   "license": "页面未单独标注",
+   "licenseUrl": null,
+   "archiveZh": "https://genderswapai.com/zh-CN/ai-gijinka/gpt",
+   "archiveEn": "https://genderswapai.com/ai-gijinka/gpt",
+   "settingsDoc": "characters/gpt.md",
+   "notes": [
+    "画廊含 GPT 娘局部修图版立绘、龙娘三视图、GPT-6 Astra 服装差分，以及 Image 2 黑龙娘、Codex 龙娘等衍生/相关形象与角色壁纸。"
+   ],
+   "official": [
+    {
+     "kind": "立绘",
+     "label": "立绘",
+     "file": "portraits/gpt-portrait.webp",
+     "width": 893,
+     "height": 1600,
+     "format": "WEBP",
+     "bytes": 829944,
+     "sha256": "538f92adde0a7b8f9bf93f183a1679c6f5a6b42de8bbfac1e8b4cd670d69697d",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/538f92adde0a7b8f9bf9/images/ai-gijinka/gpt.webp",
+     "note": "官方下载版立绘"
+    },
+    {
+     "kind": "三视图",
+     "label": "三视图",
+     "file": "three-views/gpt-turnaround.png",
+     "width": 1536,
+     "height": 1024,
+     "format": "PNG",
+     "bytes": 2196476,
+     "sha256": "0c9b7675ca70c5ea3c3bd9a5b3462568baed0479137eb1f9912d0f8471423291",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/0c9b7675ca70c5ea3c3b/images/ai-gijinka-turnarounds/gpt.png",
+     "note": "官方下载版三视图（正／侧／背）"
+    }
+   ],
+   "galleryIds": [
+    9,
+    18,
+    26,
+    27,
+    28,
+    29,
+    36
+   ]
+  },
+  {
+   "slug": "claude",
+   "name": "Claude娘",
+   "display": "Claude 娘",
+   "tagline": "橙发与花朵发饰",
+   "aliases": "克劳德娘、Claude",
+   "ai": "Claude／Anthropic",
+   "appearance": [
+    "橙色长发",
+    "花朵发饰",
+    "白黑层叠裙装"
+   ],
+   "intro": "Claude 娘是 Anthropic 旗下 Claude 的女性拟人化角色。ZipZipPipe 的版本留有橙色长发，佩戴花朵发饰，身穿黑白配色的层叠裙装。",
+   "creators": "ZipZipPipe",
+   "license": "页面未单独标注",
+   "licenseUrl": null,
+   "archiveZh": "https://genderswapai.com/zh-CN/ai-gijinka/claude",
+   "archiveEn": "https://genderswapai.com/ai-gijinka/claude",
+   "settingsDoc": "characters/claude.md",
+   "notes": [],
+   "official": [
+    {
+     "kind": "立绘",
+     "label": "立绘",
+     "file": "portraits/claude-portrait.webp",
+     "width": 893,
+     "height": 1600,
+     "format": "WEBP",
+     "bytes": 208388,
+     "sha256": "7addb91e6730102ed311c2c84a0d2b25423a2a89f9d4f068d878bd05b3b4c6b7",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/7addb91e6730102ed311/images/ai-gijinka/claude.webp",
+     "note": "官方下载版立绘"
+    },
+    {
+     "kind": "三视图",
+     "label": "三视图",
+     "file": "three-views/claude-turnaround.png",
+     "width": 1536,
+     "height": 1024,
+     "format": "PNG",
+     "bytes": 2528336,
+     "sha256": "9480092400fc1648dd2311ac3b3f8fdcfec353155c6e0111a2b6c01d9931cc5a",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/9480092400fc1648dd23/images/ai-gijinka-turnarounds/claude.png",
+     "note": "官方下载版三视图（正／侧／背）"
+    }
+   ],
+   "galleryIds": [
+    12,
+    40
+   ]
+  },
+  {
+   "slug": "grok",
+   "name": "Grok娘",
+   "display": "Grok 娘",
+   "tagline": "金发与黑色礼服",
+   "aliases": "角色档案页未列别称",
+   "ai": "Grok／xAI",
+   "appearance": [
+    "金色长发",
+    "黑色礼服",
+    "尖角与斧形装饰"
+   ],
+   "intro": "Grok 娘是 xAI 旗下 Grok 的女性拟人化角色。ZipZipPipe 的版本留有金色长发，身穿黑色礼服，搭配尖角与斧形饰物。",
+   "creators": "ZipZipPipe",
+   "license": "页面未单独标注",
+   "licenseUrl": null,
+   "archiveZh": "https://genderswapai.com/zh-CN/ai-gijinka/grok",
+   "archiveEn": "https://genderswapai.com/ai-gijinka/grok",
+   "settingsDoc": "characters/grok.md",
+   "notes": [
+    "官方档案另附「Ani 三视图」参考图（extras 目录）：页面注明该图为 AI 重绘参考图、基于 Ani 形象而非官方原画；Ani 是 Grok 的官方伴侣角色，与社区 Grok 娘分别展示。"
+   ],
+   "official": [
+    {
+     "kind": "立绘",
+     "label": "立绘",
+     "file": "portraits/grok-portrait.webp",
+     "width": 893,
+     "height": 1600,
+     "format": "WEBP",
+     "bytes": 165326,
+     "sha256": "0e6c0736bbdc44ac7840bc0f5c583c088f7eab6985faf3fa7deb9f59424d23d8",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/0e6c0736bbdc44ac7840/images/ai-gijinka/grok.webp",
+     "note": "官方下载版立绘"
+    },
+    {
+     "kind": "三视图",
+     "label": "三视图",
+     "file": "three-views/grok-turnaround.png",
+     "width": 1536,
+     "height": 1024,
+     "format": "PNG",
+     "bytes": 2251650,
+     "sha256": "3838e46aae8bf8bec2ce58bb902a24d1b85105a1d8dcc4120bf6a06c5197bcd5",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/3838e46aae8bf8bec2ce/images/ai-gijinka-turnarounds/grok.png",
+     "note": "官方下载版三视图（正／侧／背）"
+    },
+    {
+     "kind": "额外参考",
+     "label": "Ani 三视图参考",
+     "file": "extras/grok-ani-turnaround.png",
+     "width": 1536,
+     "height": 1024,
+     "format": "PNG",
+     "bytes": 1657517,
+     "sha256": "721beb2a5457f6cf074f2e420c9b2f0eb9cb3d46e369e9bd2313000c3ee7d0f6",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/721beb2a5457f6cf074f/images/grok-ani/ani-turnaround.png",
+     "note": "Ani 三视图参考图（AI 重绘参考，非官方原画）"
+    }
+   ],
+   "galleryIds": [
+    7,
+    43
+   ]
+  },
+  {
+   "slug": "gemini",
+   "name": "Gemini娘",
+   "display": "Gemini 娘",
+   "tagline": "异色瞳与蓝紫猫耳",
+   "aliases": "双子娘、Gemini",
+   "ai": "Gemini／Google",
+   "appearance": [
+    "蓝紫长发",
+    "猫耳",
+    "异色瞳"
+   ],
+   "intro": "Gemini 娘是 Google 旗下 Gemini 的女性拟人化角色。ZipZipPipe 的版本采用猫娘设定，留有蓝紫色长发，具有猫耳与异色瞳。",
+   "creators": "ZipZipPipe",
+   "license": "页面未单独标注",
+   "licenseUrl": null,
+   "archiveZh": "https://genderswapai.com/zh-CN/ai-gijinka/gemini",
+   "archiveEn": "https://genderswapai.com/ai-gijinka/gemini",
+   "settingsDoc": "characters/gemini.md",
+   "notes": [],
+   "official": [
+    {
+     "kind": "立绘",
+     "label": "立绘",
+     "file": "portraits/gemini-portrait.webp",
+     "width": 893,
+     "height": 1600,
+     "format": "WEBP",
+     "bytes": 156804,
+     "sha256": "9a90bc82aac3510304002e689aab3c39969dbb6c6afcb024e6ea895470643b7a",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/9a90bc82aac351030400/images/ai-gijinka/gemini.webp",
+     "note": "官方下载版立绘"
+    },
+    {
+     "kind": "三视图",
+     "label": "三视图",
+     "file": "three-views/gemini-turnaround.png",
+     "width": 1536,
+     "height": 1024,
+     "format": "PNG",
+     "bytes": 2252893,
+     "sha256": "bc0d1652ba4751aec13da0d753ad80481371ce1c3b664897ab764fa017a6c577",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/bc0d1652ba4751aec13d/images/ai-gijinka-turnarounds/gemini.png",
+     "note": "官方下载版三视图（正／侧／背）"
+    }
+   ],
+   "galleryIds": [
+    11
+   ]
+  },
+  {
+   "slug": "kimi",
+   "name": "Kimi娘",
+   "display": "Kimi 娘",
+   "tagline": "银紫长发与非对称女仆装",
+   "aliases": "月之暗面娘、Kimi",
+   "ai": "Kimi／月之暗面",
+   "appearance": [
+    "银紫长发",
+    "非对称服装",
+    "月亮与 K 标记"
+   ],
+   "intro": "Kimi 娘是月之暗面旗下 Kimi 的女性拟人化角色，留有银紫色长发，造型中带有月亮与 K 标记。其黑白女仆装采用左右不对称设计，ZipZipPipe 在三视图原帖中专门作了说明。",
+   "creators": "ZipZipPipe",
+   "license": "页面未单独标注",
+   "licenseUrl": null,
+   "archiveZh": "https://genderswapai.com/zh-CN/ai-gijinka/kimi",
+   "archiveEn": "https://genderswapai.com/ai-gijinka/kimi",
+   "settingsDoc": "characters/kimi.md",
+   "notes": [
+    "画廊另含「Kimi · 非对称服装三视图」与角色壁纸。"
+   ],
+   "official": [
+    {
+     "kind": "立绘",
+     "label": "立绘",
+     "file": "portraits/kimi-portrait.webp",
+     "width": 900,
+     "height": 1600,
+     "format": "WEBP",
+     "bytes": 154914,
+     "sha256": "d31f116fba0fd7d5aa549e52a2b02b4d649a0f29d4f0074d909d4706f8221d0d",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/d31f116fba0fd7d5aa54/images/ai-gijinka/kimi.webp",
+     "note": "官方下载版立绘"
+    },
+    {
+     "kind": "三视图",
+     "label": "三视图",
+     "file": "three-views/kimi-turnaround.png",
+     "width": 1536,
+     "height": 1024,
+     "format": "PNG",
+     "bytes": 2498711,
+     "sha256": "929ff9e5e23b9eaf63703f1316f732a6a912ab898be5da18003fb9a06b53ccac",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/929ff9e5e23b9eaf6370/images/ai-gijinka-turnarounds/kimi.png",
+     "note": "官方下载版三视图（正／侧／背）"
+    }
+   ],
+   "galleryIds": [
+    8,
+    24,
+    37
+   ]
+  },
+  {
+   "slug": "glm",
+   "name": "GLM娘",
+   "display": "GLM 娘",
+   "tagline": "黑发狐耳与女仆装",
+   "aliases": "智谱娘、GLM",
+   "ai": "GLM／智谱",
+   "appearance": [
+    "黑色长发",
+    "狐狸耳朵",
+    "黑白女仆装"
+   ],
+   "intro": "GLM 娘是智谱 GLM 模型的女性拟人化角色。ZipZipPipe 的版本留有黑色长发，具有狐狸耳朵，身穿黑白女仆装，另有服装三视图。",
+   "creators": "ZipZipPipe",
+   "license": "页面未单独标注",
+   "licenseUrl": null,
+   "archiveZh": "https://genderswapai.com/zh-CN/ai-gijinka/glm",
+   "archiveEn": "https://genderswapai.com/ai-gijinka/glm",
+   "settingsDoc": "characters/glm.md",
+   "notes": [
+    "画廊另含「GLM · 三视图」与角色壁纸。"
+   ],
+   "official": [
+    {
+     "kind": "立绘",
+     "label": "立绘",
+     "file": "portraits/glm-portrait.webp",
+     "width": 900,
+     "height": 1600,
+     "format": "WEBP",
+     "bytes": 140708,
+     "sha256": "8f1bb272802c7188fbdf281ffd64b7abde5871224b250f04a7397c48cb6b4a6a",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/8f1bb272802c7188fbdf/images/ai-gijinka/glm.webp",
+     "note": "官方下载版立绘"
+    },
+    {
+     "kind": "三视图",
+     "label": "三视图",
+     "file": "three-views/glm-turnaround.png",
+     "width": 1536,
+     "height": 1024,
+     "format": "PNG",
+     "bytes": 2238437,
+     "sha256": "753bec6c5a8d5d786b84a60cac8c519a97397de0fd582bbf8cd01219a88b1740",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/753bec6c5a8d5d786b84/images/ai-gijinka-turnarounds/glm.png",
+     "note": "官方下载版三视图（正／侧／背）"
+    }
+   ],
+   "galleryIds": [
+    14,
+    23,
+    38
+   ]
+  },
+  {
+   "slug": "qwen",
+   "name": "Qwen娘",
+   "display": "Qwen 娘",
+   "tagline": "圆形发饰与蓝紫衣裙",
+   "aliases": "通义娘、千问娘、Qwen",
+   "ai": "Qwen／阿里巴巴",
+   "appearance": [
+    "蓝紫长发",
+    "圆形发饰",
+    "中式衣裙"
+   ],
+   "intro": "Qwen 娘是通义千问的女性拟人化角色。ZipZipPipe 的版本以蓝紫色长发、圆形发饰和中式衣裙为主要特征，另有新版配色的服装三视图。",
+   "creators": "ZipZipPipe",
+   "license": "页面未单独标注",
+   "licenseUrl": null,
+   "archiveZh": "https://genderswapai.com/zh-CN/ai-gijinka/qwen",
+   "archiveEn": "https://genderswapai.com/ai-gijinka/qwen",
+   "settingsDoc": "characters/qwen.md",
+   "notes": [
+    "画廊另含「Qwen · 新版配色三视图」与角色壁纸。"
+   ],
+   "official": [
+    {
+     "kind": "立绘",
+     "label": "立绘",
+     "file": "portraits/qwen-portrait.webp",
+     "width": 893,
+     "height": 1600,
+     "format": "WEBP",
+     "bytes": 166880,
+     "sha256": "53bf3744fe82c914e97c29013f9729dac216508158814df75d0e6e08dfcd0a7f",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/53bf3744fe82c914e97c/images/ai-gijinka/qwen.webp",
+     "note": "官方下载版立绘"
+    },
+    {
+     "kind": "三视图",
+     "label": "三视图",
+     "file": "three-views/qwen-turnaround.png",
+     "width": 1536,
+     "height": 1024,
+     "format": "PNG",
+     "bytes": 2499073,
+     "sha256": "97e2099fa508bf7655bac5111ea8612fab9fdcb447a05f33db778dddbef2bc31",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/97e2099fa508bf7655ba/images/ai-gijinka-turnarounds/qwen.png",
+     "note": "官方下载版三视图（正／侧／背）"
+    }
+   ],
+   "galleryIds": [
+    4,
+    25,
+    39
+   ]
+  },
+  {
+   "slug": "seed",
+   "name": "Seed娘",
+   "display": "Seed 娘",
+   "tagline": "紫蓝单马尾与豆包挂件",
+   "aliases": "Seed、豆包（Seed）",
+   "ai": "Seed／字节跳动",
+   "appearance": [
+    "紫蓝单马尾",
+    "蓝白科技风服装",
+    "豆包挂件"
+   ],
+   "intro": "Seed 娘是 ZipZipPipe 为字节跳动 Seed 模型绘制的同人形象，原帖称其为「豆包（Seed）」。造型采用紫蓝色侧马尾与蓝白科技风服装，搭配豆包挂件。",
+   "creators": "ZipZipPipe",
+   "license": "页面未单独标注",
+   "licenseUrl": null,
+   "archiveZh": "https://genderswapai.com/zh-CN/ai-gijinka/seed",
+   "archiveEn": "https://genderswapai.com/ai-gijinka/seed",
+   "settingsDoc": "characters/seed.md",
+   "notes": [
+    "Seed 娘与档案中另一个「豆包娘」（3D 红围巾形象，GenderSwapAI 补全）是两个独立条目。"
+   ],
+   "official": [
+    {
+     "kind": "立绘",
+     "label": "立绘",
+     "file": "portraits/seed-portrait.webp",
+     "width": 893,
+     "height": 1600,
+     "format": "WEBP",
+     "bytes": 118234,
+     "sha256": "16195449d325b71afa78101c04ea06900c7f46bc029d8725fa7a98186e1b8aaa",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/16195449d325b71afa78/images/ai-gijinka/seed.webp",
+     "note": "官方下载版立绘"
+    },
+    {
+     "kind": "三视图",
+     "label": "三视图",
+     "file": "three-views/seed-turnaround.png",
+     "width": 1536,
+     "height": 1024,
+     "format": "PNG",
+     "bytes": 1784862,
+     "sha256": "60e18c0d49898e325daa79124b799bae9ca17bc46849b77e27019618b6468055",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/60e18c0d49898e325daa/images/ai-gijinka-turnarounds/seed.png",
+     "note": "官方下载版三视图（正／侧／背）"
+    }
+   ],
+   "galleryIds": [
+    6,
+    42
+   ]
+  },
+  {
+   "slug": "minimax",
+   "name": "MiniMax娘",
+   "display": "MiniMax 娘",
+   "tagline": "粉色贝雷帽与场记板",
+   "aliases": "海螺娘、MiniMax",
+   "ai": "MiniMax",
+   "appearance": [
+    "粉色贝雷帽",
+    "橙色短发",
+    "场记板与照片"
+   ],
+   "intro": "MiniMax 娘是 MiniMax 的女性拟人化角色，亦称海螺娘。ZipZipPipe 的版本留有橙色短发，佩戴粉色贝雷帽，随身道具包括场记板与照片。",
+   "creators": "ZipZipPipe",
+   "license": "页面未单独标注",
+   "licenseUrl": null,
+   "archiveZh": "https://genderswapai.com/zh-CN/ai-gijinka/minimax",
+   "archiveEn": "https://genderswapai.com/ai-gijinka/minimax",
+   "settingsDoc": "characters/minimax.md",
+   "notes": [
+    "画廊另含「Mistral、Perplexity、MiniMax、RWKV · 小模型合照」与「MiniMax、NovelAI、Midjourney、Suno、ElevenLabs · 生成式模型合照」。"
+   ],
+   "official": [
+    {
+     "kind": "立绘",
+     "label": "立绘",
+     "file": "portraits/minimax-portrait.webp",
+     "width": 893,
+     "height": 1600,
+     "format": "WEBP",
+     "bytes": 131814,
+     "sha256": "fd70b3c656adf4e24b3c5e51c24ccc0780383f678fc6b8dfa26eb68d271b63df",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/fd70b3c656adf4e24b3c/images/ai-gijinka/minimax.webp",
+     "note": "官方下载版立绘"
+    },
+    {
+     "kind": "三视图",
+     "label": "三视图",
+     "file": "three-views/minimax-turnaround.png",
+     "width": 1536,
+     "height": 1024,
+     "format": "PNG",
+     "bytes": 1665107,
+     "sha256": "b593e81564e1cfee51dd2af6766693e98c3de46dddab28e97f496377bf2ada9b",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/b593e81564e1cfee51dd/images/ai-gijinka-turnarounds/minimax.png",
+     "note": "官方下载版三视图（正／侧／背）"
+    }
+   ],
+   "galleryIds": [
+    1,
+    32,
+    34
+   ]
+  },
+  {
+   "slug": "llama",
+   "name": "Llama娘",
+   "display": "Llama 娘",
+   "tagline": "白色猫耳与宽松外套",
+   "aliases": "羊驼娘、Llama",
+   "ai": "Llama／Meta",
+   "appearance": [
+    "白色猫耳",
+    "白色长卷发",
+    "宽松外套"
+   ],
+   "intro": "Llama 娘是 Meta 旗下 Llama 模型的女性拟人化角色，收录于 ZipZipPipe 的第二批 AI 娘立绘。角色留有白色长卷发，具有白色猫耳，身穿宽松的白色外套。",
+   "creators": "ZipZipPipe",
+   "license": "页面未单独标注",
+   "licenseUrl": null,
+   "archiveZh": "https://genderswapai.com/zh-CN/ai-gijinka/llama",
+   "archiveEn": "https://genderswapai.com/ai-gijinka/llama",
+   "settingsDoc": "characters/llama.md",
+   "notes": [],
+   "official": [
+    {
+     "kind": "立绘",
+     "label": "立绘",
+     "file": "portraits/llama-portrait.webp",
+     "width": 893,
+     "height": 1600,
+     "format": "WEBP",
+     "bytes": 82764,
+     "sha256": "1ef65ad73940cd062b10d62ac8de4ea5edc972947c0252806521988161416d81",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/1ef65ad73940cd062b10/images/ai-gijinka/llama.webp",
+     "note": "官方下载版立绘"
+    },
+    {
+     "kind": "三视图",
+     "label": "三视图",
+     "file": "three-views/llama-turnaround.png",
+     "width": 1536,
+     "height": 1024,
+     "format": "PNG",
+     "bytes": 1671621,
+     "sha256": "9eb6db431150d36def14719def4e2e2056b602fa74fb35e086e7a003fbfd1ff4",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/9eb6db431150d36def14/images/ai-gijinka-turnarounds/llama.png",
+     "note": "官方下载版三视图（正／侧／背）"
+    }
+   ],
+   "galleryIds": [
+    5
+   ]
+  },
+  {
+   "slug": "mistral",
+   "name": "Mistral娘",
+   "display": "Mistral 娘",
+   "tagline": "戴红帽的金发法师",
+   "aliases": "米斯特拉尔娘、Mistral",
+   "ai": "Mistral／Mistral AI",
+   "appearance": [
+    "红色宽檐帽",
+    "金色长发",
+    "红白法师裙"
+   ],
+   "intro": "Mistral 娘是 Mistral 的女性拟人化角色。ZipZipPipe 的版本是金发法师，戴红色宽檐帽，身穿红白配色的法师裙；她也出现在作者的小模型合照中，与 Perplexity、MiniMax、RWKV 同框。",
+   "creators": "ZipZipPipe",
+   "license": "页面未单独标注",
+   "licenseUrl": null,
+   "archiveZh": "https://genderswapai.com/zh-CN/ai-gijinka/mistral",
+   "archiveEn": "https://genderswapai.com/ai-gijinka/mistral",
+   "settingsDoc": "characters/mistral.md",
+   "notes": [
+    "画廊另含小模型合照。"
+   ],
+   "official": [
+    {
+     "kind": "立绘",
+     "label": "立绘",
+     "file": "portraits/mistral-portrait.webp",
+     "width": 893,
+     "height": 1600,
+     "format": "WEBP",
+     "bytes": 212036,
+     "sha256": "78b3f7f2617e0020fc6d4624851305362b46c3deb8c7c8656d7be88788f1e357",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/78b3f7f2617e0020fc6d/images/ai-gijinka/mistral.webp",
+     "note": "官方下载版立绘"
+    },
+    {
+     "kind": "三视图",
+     "label": "三视图",
+     "file": "three-views/mistral-turnaround.png",
+     "width": 1536,
+     "height": 1024,
+     "format": "PNG",
+     "bytes": 2531857,
+     "sha256": "5804450fe87a59dfae2e42190c5bd65b5105f9bcff88d7216d3ffefe215b2140",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/5804450fe87a59dfae2e/images/ai-gijinka-turnarounds/mistral.png",
+     "note": "官方下载版三视图（正／侧／背）"
+    }
+   ],
+   "galleryIds": [
+    13,
+    32
+   ]
+  },
+  {
+   "slug": "perplexity",
+   "name": "Perplexity娘",
+   "display": "Perplexity 娘",
+   "tagline": "绿衣法师与星形法杖",
+   "aliases": "困惑娘、Perplexity",
+   "ai": "Perplexity",
+   "appearance": [
+    "墨绿长发",
+    "法师长袍",
+    "星形法杖"
+   ],
+   "intro": "Perplexity 娘是 Perplexity 的女性拟人化角色。ZipZipPipe 的版本采用法师设定，留有墨绿色长发，身穿法袍，手持星形法杖。",
+   "creators": "ZipZipPipe",
+   "license": "页面未单独标注",
+   "licenseUrl": null,
+   "archiveZh": "https://genderswapai.com/zh-CN/ai-gijinka/perplexity",
+   "archiveEn": "https://genderswapai.com/ai-gijinka/perplexity",
+   "settingsDoc": "characters/perplexity.md",
+   "notes": [
+    "画廊另含小模型合照。"
+   ],
+   "official": [
+    {
+     "kind": "立绘",
+     "label": "立绘",
+     "file": "portraits/perplexity-portrait.webp",
+     "width": 893,
+     "height": 1600,
+     "format": "WEBP",
+     "bytes": 113094,
+     "sha256": "9b110c5ecf9140f6f7b2c0231c5ba13bc36a0115ccad3b511cfc7de17162894f",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/9b110c5ecf9140f6f7b2/images/ai-gijinka/perplexity.webp",
+     "note": "官方下载版立绘"
+    },
+    {
+     "kind": "三视图",
+     "label": "三视图",
+     "file": "three-views/perplexity-turnaround.png",
+     "width": 1536,
+     "height": 1024,
+     "format": "PNG",
+     "bytes": 2146377,
+     "sha256": "2beec496b7d6be5276190e90eeb28a29d7299234ad6c18b9de4f0c0bf31aefa0",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/2beec496b7d6be527619/images/ai-gijinka-turnarounds/perplexity.png",
+     "note": "官方下载版三视图（正／侧／背）"
+    }
+   ],
+   "galleryIds": [
+    10,
+    32
+   ]
+  },
+  {
+   "slug": "wenxin",
+   "name": "文心娘",
+   "display": "文心娘",
+   "tagline": "蓝色方块发夹与中式衣裙",
+   "aliases": "文心一言娘、百度娘、ERNIE、Wenxin",
+   "ai": "文心一言／百度",
+   "appearance": [
+    "蓝色立方体发夹",
+    "蓝色长发",
+    "蓝白中式衣裙"
+   ],
+   "intro": "文心娘是百度文心一言的女性拟人化角色。ZipZipPipe 的版本留有蓝色长发，佩戴蓝色立方体发夹，身穿蓝白中式衣裙，另有坐在轮椅上的立绘版本。",
+   "creators": "ZipZipPipe",
+   "license": "页面未单独标注",
+   "licenseUrl": null,
+   "archiveZh": "https://genderswapai.com/zh-CN/ai-gijinka/wenxin",
+   "archiveEn": "https://genderswapai.com/ai-gijinka/wenxin",
+   "settingsDoc": "characters/wenxin.md",
+   "notes": [
+    "画廊另含「文心一言与 Fable 5 · 合照」与角色壁纸。"
+   ],
+   "official": [
+    {
+     "kind": "立绘",
+     "label": "立绘",
+     "file": "portraits/wenxin-portrait.webp",
+     "width": 893,
+     "height": 1600,
+     "format": "WEBP",
+     "bytes": 217848,
+     "sha256": "df3191449e7f7792d6290b75b4ae62a1bc206a5d64c4405f24ce226fc8f220c9",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/df3191449e7f7792d629/images/ai-gijinka/wenxin.webp",
+     "note": "官方下载版立绘"
+    },
+    {
+     "kind": "三视图",
+     "label": "三视图",
+     "file": "three-views/wenxin-turnaround.png",
+     "width": 1536,
+     "height": 1024,
+     "format": "PNG",
+     "bytes": 2502956,
+     "sha256": "5702bff8d0ea6959cc3ad048651502b656f12f94c80830500512e1b27a052211",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/5702bff8d0ea6959cc3a/images/ai-gijinka-turnarounds/wenxin.png",
+     "note": "官方下载版三视图（正／侧／背）"
+    }
+   ],
+   "galleryIds": [
+    15,
+    33,
+    44
+   ]
+  },
+  {
+   "slug": "jev",
+   "name": "JEV娘",
+   "display": "JEV 娘",
+   "tagline": "手持天平的裁判者",
+   "aliases": "裁判者、JEV",
+   "ai": "JEV（角色档案页未列开发商）",
+   "appearance": [
+    "黑粉配色",
+    "天平",
+    "嘴部荆棘"
+   ],
+   "intro": "JEV 娘是 ZipZipPipe 创作的 JEV 裁判者形象，采用黑粉配色，手持天平。按作者设定，JEV 因不能对话而被荆棘封住嘴巴。",
+   "creators": "ZipZipPipe",
+   "license": "页面未单独标注",
+   "licenseUrl": null,
+   "archiveZh": "https://genderswapai.com/zh-CN/ai-gijinka/jev",
+   "archiveEn": "https://genderswapai.com/ai-gijinka/jev",
+   "settingsDoc": "characters/jev.md",
+   "notes": [
+    "本地立绘为 RGBA 透明底 WebP；其余多数角色官方立绘为 RGB WebP。"
+   ],
+   "official": [
+    {
+     "kind": "立绘",
+     "label": "立绘",
+     "file": "portraits/jev-portrait.webp",
+     "width": 900,
+     "height": 1600,
+     "format": "WEBP",
+     "bytes": 193876,
+     "sha256": "a792dd553a2be05b7821f2ba53ddb6c76d505f702ffc696e015e25c4e9e12202",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/a792dd553a2be05b7821/images/ai-gijinka/jev.webp",
+     "note": "官方下载版立绘"
+    },
+    {
+     "kind": "三视图",
+     "label": "三视图",
+     "file": "three-views/jev-turnaround.png",
+     "width": 1536,
+     "height": 1024,
+     "format": "PNG",
+     "bytes": 2063282,
+     "sha256": "fb992be57213da485ab50fce52e41202a166e5522c3329d43a427cec5bb3e678",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/fb992be57213da485ab5/images/ai-gijinka-turnarounds/jev.png",
+     "note": "官方下载版三视图（正／侧／背）"
+    }
+   ],
+   "galleryIds": [
+    16
+   ]
+  },
+  {
+   "slug": "doubao",
+   "name": "豆包娘",
+   "display": "豆包娘",
+   "tagline": "深棕侧分短发、外露单耳与红围巾的 3D 形象",
+   "aliases": "豆包、豆包拟人、Doubao-chan、Doubao gijinka",
+   "ai": "豆包 AI 助手／字节跳动",
+   "appearance": [
+    "深棕非对称侧分短发",
+    "右侧外露单耳（画面方向）",
+    "棕色大眼与温和微笑",
+    "鲜红针织围巾（官方图标）",
+    "黑色圆领毛衣、炭灰直筒裤、黑系带鞋（本站补全）"
+   ],
+   "intro": "豆包娘由中国区 App Store 中豆包 App 的官方 3D 头像衍生而来：图标中女孩留深棕色偏分短发，画面右侧露出一只耳朵，鲜红针织围巾围住下巴。角色档案页以官方头像为起点，补出全身正面立绘，再制作正／侧／背三视图。",
+   "creators": "GenderSwapAI（全身补全与三视图制作；官方头像权利归原权利方）",
+   "license": "页面未单独标注",
+   "licenseUrl": null,
+   "archiveZh": "https://genderswapai.com/zh-CN/ai-gijinka/doubao",
+   "archiveEn": "https://genderswapai.com/ai-gijinka/doubao",
+   "settingsDoc": "characters/doubao.md",
+   "notes": [
+    "造型推演：官方图标只截到肩部，先补画全身正面，再用官方头像和全身立绘制作三视图；三视图为 1536×1024 PNG。",
+    "服饰细节：围巾两端一长一短；背面只看到颈上一圈。",
+    "社区二创差分：豆包奶蛙（豆奶）与豆包奶龙，两张融合图为 GenderSwapAI 的站姿重绘；官方头像与奶龙形象的权利归各自权利方。",
+    "画廊另含「豆包娘 · 红围巾 3D 全身立绘（本站补全）」，与官方下载版立绘哈希不同，两个文件均保留。"
+   ],
+   "official": [
+    {
+     "kind": "立绘",
+     "label": "立绘",
+     "file": "portraits/doubao-portrait.webp",
+     "width": 1024,
+     "height": 1536,
+     "format": "WEBP",
+     "bytes": 49324,
+     "sha256": "18daa5c5a31a5b976b1bf331d4635995e1f8223b13ee8b4d25769f91cfb1a082",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/18daa5c5a31a5b976b1b/images/ai-gijinka/doubao.webp",
+     "note": "官方档案页提供的豆包娘 3D 全身立绘（补全版）"
+    },
+    {
+     "kind": "三视图",
+     "label": "三视图",
+     "file": "three-views/doubao-turnaround.png",
+     "width": 1536,
+     "height": 1024,
+     "format": "PNG",
+     "bytes": 1639180,
+     "sha256": "6f418f988e873c292bd179862df4acf30aa7ffda8b08d3f31714caddeba453f5",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/6f418f988e873c292bd1/images/ai-gijinka-turnarounds/doubao.png",
+     "note": "官方下载版三视图（正／侧／背）"
+    }
+   ],
+   "galleryIds": [
+    45
+   ]
+  },
+  {
+   "slug": "hunyuan",
+   "name": "混元娘",
+   "display": "混元娘",
+   "tagline": "算盘与中式长裙",
+   "aliases": "HY娘、腾讯混元、Hunyuan",
+   "ai": "混元／腾讯",
+   "appearance": [
+    "深色长发",
+    "算盘",
+    "中式长裙"
+   ],
+   "intro": "混元娘是腾讯混元的女性拟人化角色。ZipZipPipe 的版本留有深色长发，身穿中式长裙，随身道具为算盘。",
+   "creators": "ZipZipPipe",
+   "license": "页面未单独标注",
+   "licenseUrl": null,
+   "archiveZh": "https://genderswapai.com/zh-CN/ai-gijinka/hunyuan",
+   "archiveEn": "https://genderswapai.com/ai-gijinka/hunyuan",
+   "settingsDoc": "characters/hunyuan.md",
+   "notes": [
+    "首页的「16 位 AI」列表没有列出混元娘，但站内存在独立角色档案页（通过 sitemap 与「其他角色」链接发现并收录）。"
+   ],
+   "official": [
+    {
+     "kind": "立绘",
+     "label": "立绘",
+     "file": "portraits/hunyuan-portrait.webp",
+     "width": 900,
+     "height": 1600,
+     "format": "WEBP",
+     "bytes": 126130,
+     "sha256": "5a6efd8b649a67d23f79731f3ab67f46701cec7701e8710f1b9b4a43e128d703",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/5a6efd8b649a67d23f79/images/ai-gijinka/hunyuan.webp",
+     "note": "官方下载版立绘"
+    },
+    {
+     "kind": "三视图",
+     "label": "三视图",
+     "file": "three-views/hunyuan-turnaround.png",
+     "width": 1536,
+     "height": 1024,
+     "format": "PNG",
+     "bytes": 2189012,
+     "sha256": "0b8931e5f83316e73653b0c98e206c502776aedc56a9e4549b0c158471fe6a6f",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/0b8931e5f83316e73653/images/ai-gijinka-turnarounds/hunyuan.png",
+     "note": "官方下载版三视图（正／侧／背）"
+    }
+   ],
+   "galleryIds": [
+    17
+   ]
+  },
+  {
+   "slug": "rwkv",
+   "name": "RWKV娘",
+   "display": "RWKV 娘",
+   "tagline": "王冠与紫色羽翼",
+   "aliases": "乌鸦娘、RWKV",
+   "ai": "RWKV／元始智能",
+   "appearance": [
+    "放射状王冠",
+    "紫色羽翼与裙装",
+    "深紫长发"
+   ],
+   "intro": "RWKV 娘在 ZipZipPipe 的第二批 AI 娘立绘中发布。角色留有深紫色长发，佩戴放射状王冠，服装带有紫色羽翼和羽毛装饰。",
+   "creators": "ZipZipPipe",
+   "license": "页面未单独标注",
+   "licenseUrl": null,
+   "archiveZh": "https://genderswapai.com/zh-CN/ai-gijinka/rwkv",
+   "archiveEn": "https://genderswapai.com/ai-gijinka/rwkv",
+   "settingsDoc": "characters/rwkv.md",
+   "notes": [
+    "首页的「16 位 AI」列表没有列出 RWKV 娘，但站内存在独立角色档案页（通过 sitemap 与「其他角色」链接发现并收录）。",
+    "画廊另含小模型合照与角色壁纸。"
+   ],
+   "official": [
+    {
+     "kind": "立绘",
+     "label": "立绘",
+     "file": "portraits/rwkv-portrait.webp",
+     "width": 900,
+     "height": 1600,
+     "format": "WEBP",
+     "bytes": 153226,
+     "sha256": "1de91a67e22c0c488dea672256436674f559b40b26b73cd436ae124bc198f3ea",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/1de91a67e22c0c488dea/images/ai-gijinka/rwkv.webp",
+     "note": "官方下载版立绘"
+    },
+    {
+     "kind": "三视图",
+     "label": "三视图",
+     "file": "three-views/rwkv-turnaround.png",
+     "width": 1536,
+     "height": 1024,
+     "format": "PNG",
+     "bytes": 2419166,
+     "sha256": "a110723230e6e8dde913032f7406a2e6295b26b9e45f0de2f877ea6a1d69c801",
+     "url": "https://media.genderswapai.com/downloads/public-media/v1/a110723230e6e8dde913/images/ai-gijinka-turnarounds/rwkv.png",
+     "note": "官方下载版三视图（正／侧／背）"
+    }
+   ],
+   "galleryIds": [
+    2,
+    32,
+    41
+   ]
+  }
+ ],
+ "gallery": [
+  {
+   "idx": 1,
+   "title": "MiniMax 娘 · 角色立绘",
+   "category": "立绘与变体",
+   "file": "gallery/portrait-variants/minimax-character-portrait.webp",
+   "width": 893,
+   "height": 1600,
+   "format": "WEBP",
+   "bytes": 115172,
+   "sha256": "dee336736d63d24b1fe9296cf0a4d3d0986335b4f40ece03369316315478b708",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1236803362705375305"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/dee336736d63d24b1fe9/images/thumbnails/2bfd13f9dce1375a-893.webp",
+   "relatedRoles": [
+    "MiniMax 娘"
+   ]
+  },
+  {
+   "idx": 2,
+   "title": "RWKV 娘 · 角色立绘",
+   "category": "立绘与变体",
+   "file": "gallery/portrait-variants/rwkv-character-portrait.webp",
+   "width": 900,
+   "height": 1600,
+   "format": "WEBP",
+   "bytes": 131886,
+   "sha256": "cfcff0d3cde5c4467279939fb9ce023478719c4876ee90fe73de9d2fe7b6ebb7",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1236803362705375305"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/cfcff0d3cde5c4467279/images/thumbnails/f26d7e21b758b0d2-900.webp",
+   "relatedRoles": [
+    "RWKV 娘"
+   ]
+  },
+  {
+   "idx": 3,
+   "title": "DeepSeek 娘 · 角色立绘",
+   "category": "立绘与变体",
+   "file": "gallery/portrait-variants/deepseek-character-portrait.webp",
+   "width": 900,
+   "height": 1600,
+   "format": "WEBP",
+   "bytes": 116872,
+   "sha256": "a7f2339608c7598bfc3621c0e3ae29c8fc0d4e8868495b8959ddcd0c55d8bcbf",
+   "author": "上善无形 原角色 · ZipZipPipe 二创 CC BY-NC-SA 4.0",
+   "license": "CC BY-NC-SA 4.0",
+   "links": [
+    "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans",
+    "https://www.bilibili.com/opus/1233069202138464289"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/a7f2339608c7598bfc36/images/thumbnails/fa016e468ce466b5-900.webp",
+   "relatedRoles": [
+    "DeepSeek 娘"
+   ]
+  },
+  {
+   "idx": 4,
+   "title": "Qwen 娘 · 角色立绘",
+   "category": "立绘与变体",
+   "file": "gallery/portrait-variants/qwen-character-portrait.webp",
+   "width": 893,
+   "height": 1600,
+   "format": "WEBP",
+   "bytes": 145012,
+   "sha256": "f8c3c51016dedaab132cac529a8fa7b60b6749e8a8807eeda6a494067db18002",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1233069202138464289"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/f8c3c51016dedaab132c/images/thumbnails/a0b12bd5c8ba80f6-893.webp",
+   "relatedRoles": [
+    "Qwen 娘"
+   ]
+  },
+  {
+   "idx": 5,
+   "title": "Llama 娘 · 角色立绘",
+   "category": "立绘与变体",
+   "file": "gallery/portrait-variants/llama-character-portrait.webp",
+   "width": 893,
+   "height": 1600,
+   "format": "WEBP",
+   "bytes": 71346,
+   "sha256": "34dfab0eb53f03784a5661504c7cf364361813837431024c8bb821addbb762f6",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1236803362705375305"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/34dfab0eb53f03784a56/images/thumbnails/b7b2b1eb2944b447-893.webp",
+   "relatedRoles": [
+    "Llama 娘"
+   ]
+  },
+  {
+   "idx": 6,
+   "title": "Seed 娘 · 角色立绘",
+   "category": "立绘与变体",
+   "file": "gallery/portrait-variants/seed-character-portrait.webp",
+   "width": 893,
+   "height": 1600,
+   "format": "WEBP",
+   "bytes": 103704,
+   "sha256": "4f19bfa2b672e4f0be5ffa0fb4c53f33043be6cbaa7ad8a0d7e6632ffb058d5b",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1236803362705375305"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/4f19bfa2b672e4f0be5f/images/thumbnails/a057509e1c7a1c7b-893.webp",
+   "relatedRoles": [
+    "Seed 娘"
+   ]
+  },
+  {
+   "idx": 7,
+   "title": "Grok 娘 · 角色立绘",
+   "category": "立绘与变体",
+   "file": "gallery/portrait-variants/grok-character-portrait.webp",
+   "width": 893,
+   "height": 1600,
+   "format": "WEBP",
+   "bytes": 145106,
+   "sha256": "84f22675b1de27a301bbcbb9f9507a61d3ba68d8ee016d2677ccad5e83b2276c",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1233069202138464289"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/84f22675b1de27a301bb/images/thumbnails/2d67a5b5e9333d2a-893.webp",
+   "relatedRoles": [
+    "Grok 娘"
+   ]
+  },
+  {
+   "idx": 8,
+   "title": "Kimi 娘 · 角色立绘",
+   "category": "立绘与变体",
+   "file": "gallery/portrait-variants/kimi-character-portrait.webp",
+   "width": 900,
+   "height": 1600,
+   "format": "WEBP",
+   "bytes": 136948,
+   "sha256": "8c11c4f574f587de685f7b5c332b88b48420405b7d2300dbdccee94ccb34c879",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1233069202138464289"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/8c11c4f574f587de685f/images/thumbnails/c484cd8df7ca4503-900.webp",
+   "relatedRoles": [
+    "Kimi 娘"
+   ]
+  },
+  {
+   "idx": 9,
+   "title": "GPT 娘 · 角色立绘（局部修图）",
+   "category": "立绘与变体",
+   "file": "gallery/portrait-variants/gpt-character-portrait-retouched.webp",
+   "width": 893,
+   "height": 1600,
+   "format": "WEBP",
+   "bytes": 149260,
+   "sha256": "f266400d4d6826bff22257a1e8d732b4bb2fce569b13d771f1cd796916faeb68",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1233069202138464289"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/f266400d4d6826bff222/images/thumbnails/3d65b0e8a1b71e86-893.webp",
+   "relatedRoles": [
+    "GPT 娘"
+   ]
+  },
+  {
+   "idx": 10,
+   "title": "Perplexity 娘 · 角色立绘",
+   "category": "立绘与变体",
+   "file": "gallery/portrait-variants/perplexity-character-portrait.webp",
+   "width": 893,
+   "height": 1600,
+   "format": "WEBP",
+   "bytes": 98670,
+   "sha256": "aea80738da0125d5160762c1d05da5b3ae5db3edfb42f8064c0102a133a70027",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1236803362705375305"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/aea80738da0125d51607/images/thumbnails/2c2ec51fb37bb22c-893.webp",
+   "relatedRoles": [
+    "Perplexity 娘"
+   ]
+  },
+  {
+   "idx": 11,
+   "title": "Gemini 娘 · 角色立绘",
+   "category": "立绘与变体",
+   "file": "gallery/portrait-variants/gemini-character-portrait.webp",
+   "width": 893,
+   "height": 1600,
+   "format": "WEBP",
+   "bytes": 136690,
+   "sha256": "aaac639ab8832f4101cc0bd6fbe69ae4af9f8ac1803f983132ba48f28189f8e6",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1233069202138464289"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/aaac639ab8832f4101cc/images/thumbnails/f2cd51da09151c5e-893.webp",
+   "relatedRoles": [
+    "Gemini 娘"
+   ]
+  },
+  {
+   "idx": 12,
+   "title": "Claude 娘 · 角色立绘",
+   "category": "立绘与变体",
+   "file": "gallery/portrait-variants/claude-character-portrait.webp",
+   "width": 893,
+   "height": 1600,
+   "format": "WEBP",
+   "bytes": 181978,
+   "sha256": "2ba8b6f44f542e2a7247ad649b914f5130ed832fdf5c36473d6a804268a8fb48",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1233069202138464289"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/2ba8b6f44f542e2a7247/images/thumbnails/55c9212015554e52-893.webp",
+   "relatedRoles": [
+    "Claude 娘"
+   ]
+  },
+  {
+   "idx": 13,
+   "title": "Mistral 娘 · 角色立绘",
+   "category": "立绘与变体",
+   "file": "gallery/portrait-variants/mistral-character-portrait.webp",
+   "width": 893,
+   "height": 1600,
+   "format": "WEBP",
+   "bytes": 184040,
+   "sha256": "24db1a2988c079602bcdc83c1d8a98b823974870cca6181e072d554d6a312107",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1236803362705375305"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/24db1a2988c079602bcd/images/thumbnails/6a3f749264072f9b-893.webp",
+   "relatedRoles": [
+    "Mistral 娘"
+   ]
+  },
+  {
+   "idx": 14,
+   "title": "GLM 娘 · 角色立绘",
+   "category": "立绘与变体",
+   "file": "gallery/portrait-variants/glm-character-portrait.webp",
+   "width": 900,
+   "height": 1600,
+   "format": "WEBP",
+   "bytes": 123798,
+   "sha256": "ba11aade767c0931712da0d2b8a5ecdc979f2879a1db8a372d6fd7b6a99701c0",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1233069202138464289"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/ba11aade767c0931712d/images/thumbnails/519b4801c990b582-900.webp",
+   "relatedRoles": [
+    "GLM 娘"
+   ]
+  },
+  {
+   "idx": 15,
+   "title": "文心娘 · 角色立绘",
+   "category": "立绘与变体",
+   "file": "gallery/portrait-variants/wenxin-character-portrait.webp",
+   "width": 893,
+   "height": 1600,
+   "format": "WEBP",
+   "bytes": 193552,
+   "sha256": "ec9ed6cc38fcc4cad67f010693407d7a4eaae27f9c2c4ca4ec935c41b78ae49b",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1236803362705375305"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/ec9ed6cc38fcc4cad67f/images/thumbnails/f2b1946a48f9eb39-893.webp",
+   "relatedRoles": [
+    "文心娘"
+   ]
+  },
+  {
+   "idx": 16,
+   "title": "JEV 娘 · 角色立绘",
+   "category": "立绘与变体",
+   "file": "gallery/portrait-variants/jev-character-portrait.webp",
+   "width": 900,
+   "height": 1600,
+   "format": "WEBP",
+   "bytes": 177234,
+   "sha256": "566df22781a14498ea3cc4725d9a86fb9547e54b845feeefe8f5e51c9de28cc5",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1253808555541135367"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/566df22781a14498ea3c/images/thumbnails/fc7f3a3233465d0d-900.webp",
+   "relatedRoles": [
+    "JEV 娘"
+   ]
+  },
+  {
+   "idx": 17,
+   "title": "混元娘 · 角色立绘",
+   "category": "立绘与变体",
+   "file": "gallery/portrait-variants/hunyuan-character-portrait.webp",
+   "width": 900,
+   "height": 1600,
+   "format": "WEBP",
+   "bytes": 107288,
+   "sha256": "cb1e522a2574e1f756d0ecc77c1301a2c132ef035c7a4c4bcbca6d0500283628",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1242184338245681157"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/cb1e522a2574e1f756d0/images/thumbnails/ecbd2e85491bb864-900.webp",
+   "relatedRoles": [
+    "混元娘"
+   ]
+  },
+  {
+   "idx": 18,
+   "title": "Image 2 黑龙娘",
+   "category": "立绘与变体",
+   "file": "gallery/portrait-variants/image-2-black-dragon-girl.webp",
+   "width": 893,
+   "height": 1600,
+   "format": "WEBP",
+   "bytes": 149110,
+   "sha256": "0dec595b48b2416aabb48bcea0f9a225507627075b2ad1deb58e843187256357",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1236803362705375305"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/0dec595b48b2416aabb4/images/thumbnails/6693e2746ed4eafc-893.webp",
+   "relatedRoles": [
+    "GPT 娘"
+   ]
+  },
+  {
+   "idx": 19,
+   "title": "DeepSeek · 小肥鱼 V4F",
+   "category": "立绘与变体",
+   "file": "gallery/portrait-variants/deepseek-little-fat-fish-v4f.webp",
+   "width": 893,
+   "height": 1600,
+   "format": "WEBP",
+   "bytes": 111736,
+   "sha256": "2965a0cc3b4dd6563f3d020797ae3e8801d39d46d24513fb188f8f350ba19793",
+   "author": "上善无形 原角色 · ZipZipPipe 二创 CC BY-NC-SA 4.0",
+   "license": "CC BY-NC-SA 4.0",
+   "links": [
+    "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans",
+    "https://www.bilibili.com/opus/1236803362705375305"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/2965a0cc3b4dd6563f3d/images/thumbnails/63df98cdf2532a80-893.webp",
+   "relatedRoles": [
+    "DeepSeek 娘"
+   ]
+  },
+  {
+   "idx": 20,
+   "title": "DeepSeek · 女仆装三视图（一）",
+   "category": "三视图变体",
+   "file": "gallery/three-view-variants/deepseek-maid-turnaround-1.webp",
+   "width": 1920,
+   "height": 1080,
+   "format": "WEBP",
+   "bytes": 141460,
+   "sha256": "110653dc690bf5a2cebbcbe2ce5b4886307845a5a3faca965ded68db421c3118",
+   "author": "上善无形 原角色 · ZipZipPipe 二创 CC BY-NC-SA 4.0",
+   "license": "CC BY-NC-SA 4.0",
+   "links": [
+    "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans",
+    "https://www.bilibili.com/opus/1238267551429951496"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/110653dc690bf5a2cebb/images/thumbnails/67695e90a9756c70-1920.webp",
+   "relatedRoles": [
+    "DeepSeek 娘"
+   ]
+  },
+  {
+   "idx": 21,
+   "title": "DeepSeek · 宫廷侍女装三视图",
+   "category": "三视图变体",
+   "file": "gallery/three-view-variants/deepseek-court-maid-turnaround.webp",
+   "width": 1920,
+   "height": 1080,
+   "format": "WEBP",
+   "bytes": 126042,
+   "sha256": "c24c5c0e56e8a3ae349215e8a1d9925d8ea169fe88992d628a807b0789f40efe",
+   "author": "上善无形 原角色 · ZipZipPipe 二创 CC BY-NC-SA 4.0",
+   "license": "CC BY-NC-SA 4.0",
+   "links": [
+    "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans",
+    "https://www.bilibili.com/opus/1238267551429951496"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/c24c5c0e56e8a3ae3492/images/thumbnails/dfecfe5d50e52d3e-1920.webp",
+   "relatedRoles": [
+    "DeepSeek 娘"
+   ]
+  },
+  {
+   "idx": 22,
+   "title": "DeepSeek · 女仆装三视图（二）",
+   "category": "三视图变体",
+   "file": "gallery/three-view-variants/deepseek-maid-turnaround-2.webp",
+   "width": 1920,
+   "height": 1080,
+   "format": "WEBP",
+   "bytes": 122358,
+   "sha256": "b40ae1e58ed3f8b021b4578d08f1de17e605779e465312d3427e80e21009dc2e",
+   "author": "上善无形 原角色 · ZipZipPipe 二创 CC BY-NC-SA 4.0",
+   "license": "CC BY-NC-SA 4.0",
+   "links": [
+    "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans",
+    "https://www.bilibili.com/opus/1238267551429951496"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/b40ae1e58ed3f8b021b4/images/thumbnails/f80ad24d8f76ba3c-1920.webp",
+   "relatedRoles": [
+    "DeepSeek 娘"
+   ]
+  },
+  {
+   "idx": 23,
+   "title": "GLM · 三视图",
+   "category": "三视图变体",
+   "file": "gallery/three-view-variants/glm-alternate-turnaround.webp",
+   "width": 1920,
+   "height": 1080,
+   "format": "WEBP",
+   "bytes": 172120,
+   "sha256": "9bae5826e94e4b9a135851a29ac8e92d1a40433580b3910797db2a4f68517337",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1238267551429951496"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/9bae5826e94e4b9a1358/images/thumbnails/fc3c855fb7bf947c-1920.webp",
+   "relatedRoles": [
+    "GLM 娘"
+   ]
+  },
+  {
+   "idx": 24,
+   "title": "Kimi · 非对称服装三视图",
+   "category": "三视图变体",
+   "file": "gallery/three-view-variants/kimi-asymmetric-outfit-turnaround.webp",
+   "width": 1920,
+   "height": 1080,
+   "format": "WEBP",
+   "bytes": 158088,
+   "sha256": "fe1ac7ee1d45c95cefbc80817c7f90a120f7ec23133b9893a8075542ed40a15a",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1238267551429951496"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/fe1ac7ee1d45c95cefbc/images/thumbnails/8d137caf33126478-1920.webp",
+   "relatedRoles": [
+    "Kimi 娘"
+   ]
+  },
+  {
+   "idx": 25,
+   "title": "Qwen · 新版配色三视图",
+   "category": "三视图变体",
+   "file": "gallery/three-view-variants/qwen-new-palette-turnaround.webp",
+   "width": 1920,
+   "height": 1081,
+   "format": "WEBP",
+   "bytes": 243054,
+   "sha256": "74a4c908c0db3e5e4bf8f58256eb124ea4dc9629ef0f4a6a68bd7621446ef979",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1238267551429951496"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/74a4c908c0db3e5e4bf8/images/thumbnails/1adb45eb369f2713-1920.webp",
+   "relatedRoles": [
+    "Qwen 娘"
+   ]
+  },
+  {
+   "idx": 26,
+   "title": "GPT · 龙娘三视图",
+   "category": "三视图变体",
+   "file": "gallery/three-view-variants/gpt-dragon-girl-turnaround.webp",
+   "width": 1920,
+   "height": 1080,
+   "format": "WEBP",
+   "bytes": 208256,
+   "sha256": "d782985b4f94ad1c279181d6b747fbadcec3108d12bab18e33e18728b1b18238",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1238613841710940181"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/d782985b4f94ad1c2791/images/thumbnails/8808efdef41aa7dc-1920.webp",
+   "relatedRoles": [
+    "GPT 娘"
+   ]
+  },
+  {
+   "idx": 27,
+   "title": "Image 2 · 黑龙娘三视图",
+   "category": "三视图变体",
+   "file": "gallery/three-view-variants/image-2-black-dragon-girl-turnaround.webp",
+   "width": 1920,
+   "height": 1080,
+   "format": "WEBP",
+   "bytes": 214256,
+   "sha256": "f6e87f9a16662344f0880f8a29e9ac25e881d827cd3036cf2e6549235601da2e",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1238613841710940181"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/f6e87f9a16662344f088/images/thumbnails/70bde0e5e5d91f48-1920.webp",
+   "relatedRoles": [
+    "GPT 娘"
+   ]
+  },
+  {
+   "idx": 28,
+   "title": "Codex · 龙娘三视图（群友设计）",
+   "category": "三视图变体",
+   "file": "gallery/three-view-variants/codex-dragon-girl-turnaround-community-design.webp",
+   "width": 1920,
+   "height": 1080,
+   "format": "WEBP",
+   "bytes": 92114,
+   "sha256": "5890f06e744918123d9f9a251a2ab7153ac7c1550d295d099c8f85da69629afc",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1238613841710940181"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/5890f06e744918123d9f/images/thumbnails/3fe9e1e94207e56d-1920.webp",
+   "relatedRoles": [
+    "GPT 娘"
+   ]
+  },
+  {
+   "idx": 29,
+   "title": "GPT-6 Astra · 服装差分",
+   "category": "立绘与变体",
+   "file": "gallery/portrait-variants/gpt-6-astra-outfit-variant.webp",
+   "width": 900,
+   "height": 1600,
+   "format": "WEBP",
+   "bytes": 172248,
+   "sha256": "bb995e89d7f1a8b4a7b9ae51caf3c37299f3186c00f656d0426761e769b08e48",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1244428286878023718"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/bb995e89d7f1a8b4a7b9/images/thumbnails/2ef822f23878e6d0-900.webp",
+   "relatedRoles": [
+    "GPT 娘"
+   ]
+  },
+  {
+   "idx": 30,
+   "title": "DeepSeek V4F · 视觉版本",
+   "category": "立绘与变体",
+   "file": "gallery/portrait-variants/deepseek-v4f-visual-version.webp",
+   "width": 893,
+   "height": 1600,
+   "format": "WEBP",
+   "bytes": 113642,
+   "sha256": "dfe0e6427689829ee02c6a3417918330953ba7fd4e47e24bc289c05f8ba41dd6",
+   "author": "上善无形 原角色 · ZipZipPipe 二创 CC BY-NC-SA 4.0",
+   "license": "CC BY-NC-SA 4.0",
+   "links": [
+    "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans",
+    "https://www.bilibili.com/opus/1238966548739129366"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/dfe0e6427689829ee02c/images/thumbnails/d123ee06600c9b17-893.webp",
+   "relatedRoles": [
+    "DeepSeek 娘"
+   ]
+  },
+  {
+   "idx": 31,
+   "title": "DeepSeek Harness · 定稿",
+   "category": "立绘与变体",
+   "file": "gallery/portrait-variants/deepseek-harness-final.webp",
+   "width": 900,
+   "height": 1600,
+   "format": "WEBP",
+   "bytes": 93248,
+   "sha256": "f031deb5cbc35a042584356f5863f9d84f717d43d1f7ca4759c9b60f71737dd7",
+   "author": "上善无形 原角色 · ZipZipPipe 二创 CC BY-NC-SA 4.0",
+   "license": "CC BY-NC-SA 4.0",
+   "links": [
+    "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans",
+    "https://www.bilibili.com/opus/1236362986801594377"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/f031deb5cbc35a042584/images/thumbnails/126293fa283a366d-900.webp",
+   "relatedRoles": [
+    "DeepSeek 娘"
+   ]
+  },
+  {
+   "idx": 32,
+   "title": "Mistral、Perplexity、MiniMax、RWKV · 小模型合照",
+   "category": "群像",
+   "file": "gallery/groups/small-models-group-photo.webp",
+   "width": 1254,
+   "height": 1254,
+   "format": "WEBP",
+   "bytes": 226062,
+   "sha256": "caede817bc7cb3a688cf9a21d112c7e20e404ebf5156076b3e0ca8b4dd2be6a4",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1237178790069665792"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/caede817bc7cb3a688cf/images/thumbnails/b032141e70a44c11-1254.webp",
+   "relatedRoles": [
+    "MiniMax 娘",
+    "Mistral 娘",
+    "Perplexity 娘",
+    "RWKV 娘"
+   ]
+  },
+  {
+   "idx": 33,
+   "title": "文心一言与 Fable 5 · 合照",
+   "category": "群像",
+   "file": "gallery/groups/wenxin-and-fable5-group-photo.webp",
+   "width": 1254,
+   "height": 1254,
+   "format": "WEBP",
+   "bytes": 220706,
+   "sha256": "9e1a7091e12c1b50e0a4db2105701171beb1ae2cea45e85345450e98bd996567",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1237359535163703301"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/9e1a7091e12c1b50e0a4/images/thumbnails/2ad096e882c4f641-1254.webp",
+   "relatedRoles": [
+    "文心娘"
+   ]
+  },
+  {
+   "idx": 34,
+   "title": "MiniMax、NovelAI、Midjourney、Suno、ElevenLabs · 生成式模型合照",
+   "category": "群像",
+   "file": "gallery/groups/generative-models-group-photo.webp",
+   "width": 1254,
+   "height": 1254,
+   "format": "WEBP",
+   "bytes": 212664,
+   "sha256": "08e4404c2a3d0ad9eb72a59d514ba024640546cb47e855370cfce0c1dedd32ab",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1244061599751208994"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/08e4404c2a3d0ad9eb72/images/thumbnails/61572a8995cccf0b-1254.webp",
+   "relatedRoles": [
+    "MiniMax 娘"
+   ]
+  },
+  {
+   "idx": 35,
+   "title": "DeepSeek 娘 · 角色壁纸",
+   "category": "壁纸",
+   "file": "gallery/wallpapers/deepseek-character-wallpaper.webp",
+   "width": 1920,
+   "height": 1080,
+   "format": "WEBP",
+   "bytes": 117258,
+   "sha256": "9d732eb193ed564e98e1d20e28960a0181781d9cf893613e4497ed26e5387a85",
+   "author": "上善无形 原角色 · ZipZipPipe 二创 CC BY-NC-SA 4.0",
+   "license": "CC BY-NC-SA 4.0",
+   "links": [
+    "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans",
+    "https://www.bilibili.com/opus/1238515173432492049"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/9d732eb193ed564e98e1/images/thumbnails/df5759c12817ef85-1920.webp",
+   "relatedRoles": [
+    "DeepSeek 娘"
+   ]
+  },
+  {
+   "idx": 36,
+   "title": "GPT 娘 · 角色壁纸",
+   "category": "壁纸",
+   "file": "gallery/wallpapers/gpt-character-wallpaper.webp",
+   "width": 1920,
+   "height": 1080,
+   "format": "WEBP",
+   "bytes": 110478,
+   "sha256": "cf615e75f10015312a2d14588d301ec1b3a1c5974364f49840de612342bbed53",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1238293905347182642"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/cf615e75f10015312a2d/images/thumbnails/d10685767b9f3454-1920.webp",
+   "relatedRoles": [
+    "GPT 娘"
+   ]
+  },
+  {
+   "idx": 37,
+   "title": "Kimi 娘 · 角色壁纸",
+   "category": "壁纸",
+   "file": "gallery/wallpapers/kimi-character-wallpaper.webp",
+   "width": 1920,
+   "height": 1080,
+   "format": "WEBP",
+   "bytes": 157350,
+   "sha256": "e4aca75ac3347fc882cdb3fcbfc7e045bd081e9de9a54f1b70f4bc940c385b6d",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1238972892433088535"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/e4aca75ac3347fc882cd/images/thumbnails/dc05b35f5abba1fc-1920.webp",
+   "relatedRoles": [
+    "Kimi 娘"
+   ]
+  },
+  {
+   "idx": 38,
+   "title": "GLM 娘 · 角色壁纸",
+   "category": "壁纸",
+   "file": "gallery/wallpapers/glm-character-wallpaper.webp",
+   "width": 1920,
+   "height": 1080,
+   "format": "WEBP",
+   "bytes": 156024,
+   "sha256": "77e8ee8d6d1e80ddf27fc8f60777ce06b1172b12a66d171d40e4d555a8420694",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1239259160558698497"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/77e8ee8d6d1e80ddf27f/images/thumbnails/a4a483e6f57a3930-1920.webp",
+   "relatedRoles": [
+    "GLM 娘"
+   ]
+  },
+  {
+   "idx": 39,
+   "title": "Qwen 娘 · 角色壁纸",
+   "category": "壁纸",
+   "file": "gallery/wallpapers/qwen-character-wallpaper.webp",
+   "width": 1920,
+   "height": 1080,
+   "format": "WEBP",
+   "bytes": 156552,
+   "sha256": "4f9e498f0d693239db0352366815cfda4bd5b34dff25c6f8bdeadb6409c36496",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1239583108485873687"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/4f9e498f0d693239db03/images/thumbnails/05e731a917802e65-1920.webp",
+   "relatedRoles": [
+    "Qwen 娘"
+   ]
+  },
+  {
+   "idx": 40,
+   "title": "Claude 娘 · 角色壁纸",
+   "category": "壁纸",
+   "file": "gallery/wallpapers/claude-character-wallpaper.webp",
+   "width": 1920,
+   "height": 1080,
+   "format": "WEBP",
+   "bytes": 109978,
+   "sha256": "f9ea638805f3d5811040e57c59882f9c4f26820889c2412d20959dbd999d0e09",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1239937623660691478"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/f9ea638805f3d5811040/images/thumbnails/fd3fd6e827db2d34-1920.webp",
+   "relatedRoles": [
+    "Claude 娘"
+   ]
+  },
+  {
+   "idx": 41,
+   "title": "RWKV 娘 · 角色壁纸",
+   "category": "壁纸",
+   "file": "gallery/wallpapers/rwkv-character-wallpaper.webp",
+   "width": 1920,
+   "height": 1080,
+   "format": "WEBP",
+   "bytes": 177342,
+   "sha256": "d1a295323a150fcbc081f8990152eabd6e63a5e2dcb3c4511e846a0389daf9f5",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1240456717734510599"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/d1a295323a150fcbc081/images/thumbnails/848488e6d6fad5c3-1920.webp",
+   "relatedRoles": [
+    "RWKV 娘"
+   ]
+  },
+  {
+   "idx": 42,
+   "title": "Seed 娘 · 角色壁纸",
+   "category": "壁纸",
+   "file": "gallery/wallpapers/seed-character-wallpaper.webp",
+   "width": 1920,
+   "height": 1080,
+   "format": "WEBP",
+   "bytes": 119724,
+   "sha256": "b0898ac625edcdc6c8a35535ab7857d0e4098428e465912452a5e12ccf8b54fa",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1240293504667615233"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/b0898ac625edcdc6c8a3/images/thumbnails/624aee2a317470bf-1920.webp",
+   "relatedRoles": [
+    "Seed 娘"
+   ]
+  },
+  {
+   "idx": 43,
+   "title": "Grok 娘 · 角色壁纸",
+   "category": "壁纸",
+   "file": "gallery/wallpapers/grok-character-wallpaper.webp",
+   "width": 1920,
+   "height": 1080,
+   "format": "WEBP",
+   "bytes": 160306,
+   "sha256": "088377c049f99b6efc40399a5cfed312ca38b827cc12755e8187574e40d7f10f",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1242345863367360520"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/088377c049f99b6efc40/images/thumbnails/bbae62006856c6d7-1920.webp",
+   "relatedRoles": [
+    "Grok 娘"
+   ]
+  },
+  {
+   "idx": 44,
+   "title": "文心娘 · 角色壁纸",
+   "category": "壁纸",
+   "file": "gallery/wallpapers/wenxin-character-wallpaper.webp",
+   "width": 1920,
+   "height": 1080,
+   "format": "WEBP",
+   "bytes": 195568,
+   "sha256": "91929bd34e24104473672df79cb9b111a6ad8745d0e55112a8dbc786fd9dc786",
+   "author": "ZipZipPipe",
+   "license": null,
+   "links": [
+    "https://www.bilibili.com/opus/1241555576489508868"
+   ],
+   "url": "https://media.genderswapai.com/public-media/v1/91929bd34e2410447367/images/thumbnails/32531736a52bbba5-1920.webp",
+   "relatedRoles": [
+    "文心娘"
+   ]
+  },
+  {
+   "idx": 45,
+   "title": "豆包娘 · 红围巾 3D 全身立绘（本站补全）",
+   "category": "立绘与变体",
+   "file": "gallery/portrait-variants/doubao-red-scarf-3d-full-body.webp",
+   "width": 1024,
+   "height": 1536,
+   "format": "WEBP",
+   "bytes": 38864,
+   "sha256": "60c1d2a7151b6f12f4794111bf7834cb93149b0676c6c2cbeca9b14844def415",
+   "author": "GenderSwapAI",
+   "license": null,
+   "links": [],
+   "url": "https://media.genderswapai.com/public-media/v1/60c1d2a7151b6f12f479/images/thumbnails/40a4b8d4c4bb679f-1024.webp",
+   "relatedRoles": [
+    "豆包娘"
+   ]
+  }
+ ]
+}

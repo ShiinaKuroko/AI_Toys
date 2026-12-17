@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>AI Toys</title>
+    <!-- Toy JS SDK：在 <head> 中同步加载，加载后全局可用 window.toy -->
+    <script src="//s1.hdslb.com/bfs/seed/toy/app/sdk/toy-sdk.js"></script>
+  </head>
+  <body>
+    <div id="app">
+      <main class="page">
+        <header class="hero">
+          <p class="eyebrow">AI TOYS · TOY SDK STARTER</p>
+          <h1>Hello, Toy!</h1>
+          <p class="subtitle">Vite + TypeScript + Toy JS SDK 已就绪，开始构建你的 AI Toy 吧。</p>
+        </header>
+
+        <section class="card" aria-labelledby="env-title">
+          <div class="card-head">
+            <h2 id="env-title">运行环境</h2>
+            <span class="badge" id="sdk-badge">检测中…</span>
+          </div>
+          <p class="hint" id="env-hint">正在检测 Toy SDK 加载状态…</p>
+          <ul class="abilities" id="abilities" aria-label="能力支持情况"></ul>
+        </section>
+
+        <section class="card" aria-labelledby="profile-title">
+          <div class="card-head">
+            <h2 id="profile-title">用户资料</h2>
+            <span class="tag">getUserProfile</span>
+          </div>
+          <p class="hint">首次调用会由 B站弹出数据确认框；昵称、头像仅用于当前 Toy 展示，页面不会拿到你的 UID。</p>
+          <div class="profile" id="profile" hidden>
+            <img class="avatar" id="profile-avatar" alt="用户头像" />
+            <div>
+              <p class="nickname" id="profile-nickname"></p>
+              <p class="meta" id="profile-meta"></p>
+            </div>
+          </div>
+          <p class="feedback" id="feedback" role="status" aria-live="polite"></p>
+          <button class="btn" id="load-profile" type="button" disabled>读取我的 B站资料</button>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
